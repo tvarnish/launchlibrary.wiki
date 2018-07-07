@@ -1,3 +1,9 @@
+<p align="center">
+  <img width="500" src="https://i.imgur.com/02Mo0ND.png">
+</p>
+
+*The logo to the right of the project name was made by [Freepik](http://www.freepik.com) from [Flaticon](https://www.flaticon.com/), and is licensed by [Creative Commons BY 3.0](http://creativecommons.org/licenses/by/3.0/)*
+
 ## About Launch Library
 Launch Library (<https://launchlibrary.net/>) is an API serving information regarding space launches, missions and agencies. From the "About" page on the Launch Library website (I thought I'd include it here, as they explain it much better than I could!),
 
